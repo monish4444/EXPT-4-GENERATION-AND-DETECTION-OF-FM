@@ -50,9 +50,14 @@ analysis.
  If any Error, correct it in code and execute again 
 
 # TABULATION 
+<img width="1280" height="736" alt="image" src="https://github.com/user-attachments/assets/1ee2942c-29a6-4cc9-b820-7c87b88f8c99" />
 
 # CALCULATION 
+<img width="802" height="1280" alt="image" src="https://github.com/user-attachments/assets/15b4e9dd-03e8-4983-8584-3b9b9d5cdf0e" />
+<img width="1063" height="1600" alt="image" src="https://github.com/user-attachments/assets/76c6b85c-ca33-40e1-9eed-93c59598bfad" />
 
 # MODEL GRAPH 
+<img width="1599" height="1400" alt="image" src="https://github.com/user-attachments/assets/c70daef5-6ed5-49d1-be11-5c5295438b47" />
 
 # RESULT
+<img width="810" height="1280" alt="image" src="https://github.com/user-attachments/assets/c8289793-f47c-40c4-b8c0-06449433103c" />
